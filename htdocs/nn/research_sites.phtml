@@ -1,0 +1,40 @@
+<?php
+require_once "../../include/myview.php";
+$t = new MyView();
+$t->title = "NutriNet";
+
+$t->content = <<<EOM
+
+<h3>NutriNet Research Sites</h3>
+
+<!-- NutriNet Research Sites table. Site code, PI, official name and state come from
+     02.Metadata_SiteInformation.csv (Ag Data Commons, doi:10.15482/USDA.ADC/30916793).
+     Institution is each PI's affiliation; it is not a column in the 02 file.
+     Plot Map and Photographs cells are left empty until the folders exist. -->
+<table class="table table-striped table-bordered">
+  <thead>
+    <tr>
+      <th>State/Province</th>
+      <th>Research Site Code</th>
+      <th>Principal Investigator</th>
+      <th>Research Site Official Name</th>
+      <th>Institution</th>
+      <th>Plot Map</th>
+      <th>Photographs</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>IA</td><td>KELLEY</td><td>Jaynes &amp; Kovar</td><td>Kelley Research Farm</td><td>USDA Agricultural Research Service</td><td></td><td></td></tr>
+    <tr><td>IA</td><td>NWRF</td><td>Helmers</td><td>Northwest Research and Demonstration Farm</td><td>Iowa State University</td><td></td><td></td></tr>
+    <tr><td>IL</td><td>DOUGLAS</td><td>Gentry</td><td>Douglas County Research Farm</td><td>University of Illinois</td><td></td><td></td></tr>
+    <tr><td>IL</td><td>DUDLEY</td><td>Christianson &amp; Pittelkow</td><td>The Dudley Smith Initiative</td><td>University of Illinois</td><td></td><td></td></tr>
+    <tr><td>IN</td><td>WQFS</td><td>Brouder &amp; Volenec</td><td>Water Quality Field Station</td><td>Purdue University</td><td></td><td></td></tr>
+    <tr><td>MN</td><td>SUBSURF</td><td>Fernandez</td><td>Southwest Research and Outreach Center</td><td>University of Minnesota</td><td></td><td></td></tr>
+    <tr><td>MO</td><td>MUDS2</td><td>Nelson</td><td>Greenley Memorial Research Center</td><td>University of Missouri</td><td></td><td></td></tr>
+    <tr><td>ON</td><td>ONT_4R</td><td>Drury</td><td>The Honourable Eugene F. Whelan Experimental Farm</td><td>Agriculture and Agri-Food Canada</td><td></td><td></td></tr>
+    <tr><td>ON</td><td>TRO</td><td>Drury</td><td>The Honourable Eugene F. Whelan Experimental Farm</td><td>Agriculture and Agri-Food Canada</td><td></td><td></td></tr>
+  </tbody>
+</table>
+EOM;
+
+$t->render('single.phtml');
